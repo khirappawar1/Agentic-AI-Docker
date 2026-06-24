@@ -10,6 +10,10 @@ Get your machine ready before Day 1. Takes about 20 minutes.
 
 ## Step 1: Python 3.10+
 
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
 ```bash
 python3 --version
 ```
@@ -20,6 +24,9 @@ Need 3.10+. If not:
 - **Other:** [python.org/downloads](https://www.python.org/downloads/)
 
 ## Step 2: Install Ollama
+
+
+![alt text](image.png)
 
 Ollama runs LLMs locally — no API key, no cost.
 
